@@ -1,0 +1,75 @@
+
+:root {
+  --nav-link-color: var(--text-secondary);
+  --nav-link-active: var(--brand-primary);
+  --nav-link-hover: var(--text-primary);
+
+  --nav-gap: 30px;
+  --nav-padding: 16px 0;
+
+  --nav-button-radius: 10px;
+  --nav-logo-size: 28px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: var(--navbar-bg);
+    min-height: var(--navbar-height);
+    padding: var(--nav-padding);
+}
+.nav-links{
+    display: flex;
+    gap: var(--nav-gap);
+    list-style-type: none;
+}
+.nav-links .nav-item a{
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+.nav-links .nav-item a:hover{
+    color: var(--brand-primary);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 20px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.logo .dev{
+    color: var(--brand-primary);
+    font-weight: 600;
+    font-size: var(--nav-logo-size);
+}
+.orange{
+    color: var(--brand-primary);
+}
+.logo:hover{
+    transform: translateY(-3px);
+}
+.nav-cta{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.nav-cta .cta-button1{
+    text-decoration: none;
+    background-color: var(--brand-primary);
+    padding: 10px 16px;
+    border-radius: var(--nav-button-radius);
+    color: var(--button-text);
+    transition: all 0.2s ease;
+}
+.cta-button1:hover{
+    background-color: var(--brand-hover);
+    transform: translateY(-5px);
+}
+.cta-button1:active{
+    background-color:var(--nav-link-active);
+    transform: translateY(0px);
+}
