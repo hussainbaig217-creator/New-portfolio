@@ -35,18 +35,19 @@
     </div>
 
   </nav>
-  
+
   <!-- closing navigation bar  -->
 
-  <section class="hero-section">
+  <section class="hero-section" id="hero">
 
     <div class="hero-conatiner">
 
       <div class="hero-content">
-        <span class="hero-status">BUILDING AND LEARNING EVERY DAY</span>
-        <h1 class="hero-title"> Turning ideas into
+        <span class="hero-status">BUILDING & LEARNING EVERY DAY</span>
+        <h1 class="hero-title"> Turning ideas into <br>
           <span class="orange">digital experiences.</span>
         </h1>
+
         <p class="hero-description">Hi, I'm Subhan. I build clean, responsive websites
           and enjoy turning creative ideas into useful
           digital experiences.</p>
@@ -61,11 +62,33 @@
           <span>CSS3</span>
           <span>JAVASCRIPT</span>
         </div>
+
       </div>
+      
+      <div class="hero-image">
+        <img src="/images/hero-section-img1.jpg" alt="">
+      </div>
+
     </div>
 
   </section>
-
+  <script src="three.r134.min.js"></script>
+  <script src="vanta.cells.min.js"></script>
+  <script>
+    VANTA.hero-section({
+      el: "#hero",
+      mouseControls: true,
+      touchControls: true,
+      gyroControls: false,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      color1: 0x0,
+      color2: 0xf27735,
+      size: 1.00,
+      speed: 1.90
+    })
+  </script>
 </body>
 
 </html>

@@ -16,7 +16,7 @@
     align-items:center;
     background-color: var(--navbar-bg);
     min-height: var(--navbar-height);
-    padding: var(--nav-padding);
+    padding: 16px 10px;
 }
 .nav-links{
     display: flex;

@@ -1,0 +1,42 @@
+.hero-section{
+    background: #8E0E00;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #1F1C18, #8E0E00);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #1F1C18, #e48a35); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+min-height: 90vh;
+padding: var(--section-padding);
+max-width:var(--content-width);
+
+
+display: flex;    
+justify-content: center;
+align-items: center;
+gap: 2rem;
+/* flex-wrap: wrap; */
+}
+.hero-content{
+    max-width: var(--content-width);
+    text-align: center;
+}
+.hero-content .hero-status{
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: #e48a35;
+    line-height: 2;
+    letter-spacing: 2px;
+    font-style: italic;
+
+    background: #070808c5;
+    padding: 6px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid #e48a35;
+
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+.hero-content .hero-title{
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.2;
+    
+}
