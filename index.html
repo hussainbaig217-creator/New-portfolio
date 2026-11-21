@@ -38,57 +38,66 @@
 
   <!-- closing navigation bar  -->
 
-  <section class="hero-section" id="hero">
 
-    <div class="hero-conatiner">
+<section class="hero-section section" id="home">
 
-      <div class="hero-content">
-        <span class="hero-status">BUILDING & LEARNING EVERY DAY</span>
-        <h1 class="hero-title"> Turning ideas into <br>
-          <span class="orange">digital experiences.</span>
-        </h1>
+    <!-- Vanta animated background -->
+    <div class="hero-background" id="vanta-bg"></div>
 
-        <p class="hero-description">Hi, I'm Subhan. I build clean, responsive websites
-          and enjoy turning creative ideas into useful
-          digital experiences.</p>
+    <!-- Hero content -->
+    <div class="container hero-container">
 
-        <div class="hero-cta">
-          <a href="#projects" class="primary-btn">Explore My Work ↗</a>
-          <a href="#contact" class="secondary-btn">Contact Me</a>
+        <div class="hero-content">
+
+            <span class="hero-status">
+                BUILDING & LEARNING EVERY DAY
+            </span>
+
+            <h1 class="hero-title">
+                Turning ideas into <br>
+                <span class="orange">digital experiences.</span>
+            </h1>
+
+            <p class="hero-description">
+                Hi, I'm Subhan. I build clean, responsive websites
+                and enjoy turning creative ideas into useful
+                digital experiences.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#projects" class="primary-btn">
+                    Explore My Work ↗
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="hero-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JAVASCRIPT</span>
+            </div>
+
         </div>
 
-        <div class="hero-tech">
-          <span>HTML5</span>
-          <span>CSS3</span>
-          <span>JAVASCRIPT</span>
+        <div class="hero-image">
+            <img src="/images/hero-section-img1.jpg"
+                 alt="Developer workspace">
         </div>
-
-      </div>
-      
-      <div class="hero-image">
-        <img src="/images/hero-section-img1.jpg" alt="">
-      </div>
 
     </div>
 
-  </section>
-  <script src="three.r134.min.js"></script>
-  <script src="vanta.cells.min.js"></script>
-  <script>
-    VANTA.hero-section({
-      el: "#hero",
-      mouseControls: true,
-      touchControls: true,
-      gyroControls: false,
-      minHeight: 200.00,
-      minWidth: 200.00,
-      scale: 1.00,
-      color1: 0x0,
-      color2: 0xf27735,
-      size: 1.00,
-      speed: 1.90
-    })
-  </script>
+</section>
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+<!-- Vanta CELLS -->
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.cells.min.js"></script>
+
+<!-- Your JavaScript -->
+<script src="js/vanta.js"></script>
 </body>
 
 </html>

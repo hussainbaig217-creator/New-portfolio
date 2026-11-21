@@ -4,45 +4,35 @@
    ========================================== */
 
 
-/* ==========================================
-   1. ROOT VARIABLES — DARK THEME
-   ========================================== */
+/* 1. ROOT VARIABLES — DARK THEME */
 
 :root {
 
     /* BRAND COLORS */
-    --brand-primary: #F28A35;
-    --brand-hover: #FF9B4A;
-    --brand-pressed: #D96E1F;
-
+    --brand-primary: #EC5E27;
+    --brand-hover: #FF7544;
+    --brand-pressed: #D94B1B;
 
     /* BACKGROUND COLORS */
     --bg-primary: #111315;
     --bg-secondary: #191C1F;
     --bg-card: #202428;
 
-
     /* TEXT COLORS */
-    --text-primary: #F5F3EF;
-    --text-secondary: #A5A9AD;
-    --text-muted: #777D82;
+    --text-primary: #FDFDF1;
+    --text-secondary: #B8B8AF;
+    --text-muted: #85857F;
 
-
-    /* BORDER COLORS */
+    /* BORDER & COMPONENT COLORS */
     --border-color: #30363B;
-
-
-    /* COMPONENT COLORS */
     --navbar-bg: var(--bg-primary);
-    --button-text: #171717;
+    --button-text: #20201D;
     --input-bg: var(--bg-secondary);
-
 
     /* TYPOGRAPHY */
     --font-heading: "Manrope", sans-serif;
     --font-body: "Inter", sans-serif;
     --font-code: "JetBrains Mono", monospace;
-
 
     /* FONT SIZES */
     --text-xs: 12px;
@@ -56,120 +46,83 @@
     --heading-lg: 56px;
     --heading-xl: 64px;
 
-
-    /* ======================================
-       GLOBAL LAYOUT
-       ====================================== */
-
-    /* CONTAINER */
+    /* GLOBAL LAYOUT */
     --container-width: 1200px;
     --container-padding: 24px;
 
-
-    /* SECTION SPACING */
     --section-padding-top: 100px;
     --section-padding-bottom: 100px;
-    --section-padding: 80px 20px;
 
-
-    /* GLOBAL GAPS */
+    /* GAPS */
     --layout-gap: 48px;
     --grid-gap: 30px;
     --flex-gap: 20px;
 
-
     /* CONTENT WIDTH */
-    --content-width: 100%;
     --content-max-width: 700px;
 
-
-    /* ======================================
-       GLOBAL SHAPE & SPACING
-       ====================================== */
-
+    /* BORDER RADIUS */
     --radius-sm: 8px;
     --radius-md: 12px;
     --radius-lg: 18px;
     --radius-full: 999px;
 
-
     /* COMPONENT PADDING */
     --button-padding: 14px 22px;
     --card-padding: 24px;
 
-
-    /* ======================================
-       NAVBAR
-       ====================================== */
-
+    /* NAVBAR */
     --navbar-height: 80px;
     --nav-gap: 30px;
     --nav-padding: 16px 0;
     --nav-button-radius: 10px;
     --nav-logo-size: 28px;
 
-
-    /* ======================================
-       SHADOWS & TRANSITIONS
-       ====================================== */
-
+    /* SHADOWS */
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.12);
     --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.18);
     --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.24);
 
+    /* TRANSITIONS */
     --transition: 250ms ease;
-
-
-    /* ======================================
-       RESPONSIVE VALUES
-       ====================================== */
-
-    --mobile-container-padding: 20px;
-    --mobile-section-padding: 60px;
-    --mobile-layout-gap: 30px;
-
 }
 
 
-/* ==========================================
-   2. LIGHT THEME
-   ========================================== */
+/* 2. LIGHT THEME */
 
 [data-theme="light"] {
 
-    /* BACKGROUND COLORS */
-    --bg-primary: #F7F7F5;
-    --bg-secondary: #EFEFEB;
+    /* BACKGROUNDS */
+    --bg-primary: #FDFDF1;
+    --bg-secondary: #F3F1E8;
     --bg-card: #FFFFFF;
 
+    /* TEXT */
+    --text-primary: #20201D;
+    --text-secondary: #686860;
+    --text-muted: #85857D;
 
-    /* TEXT COLORS */
-    --text-primary: #191919;
-    --text-secondary: #686868;
-    --text-muted: #858585;
+    /* BORDERS */
+    --border-color: #E5E2D8;
 
-
-    /* BORDER COLORS */
-    --border-color: #E5E3DF;
-
-
-    /* COMPONENT COLORS */
+    /* COMPONENTS */
     --navbar-bg: var(--bg-primary);
     --button-text: #FFFFFF;
     --input-bg: #FFFFFF;
 
+    /* BRAND */
+    --brand-primary: #C94B20;
+    --brand-hover: #AD3D18;
+    --brand-pressed: #913114;
 
-    /* BRAND COLORS */
-    --brand-primary: #C85F13;
-    --brand-hover: #A94D0D;
-    --brand-pressed: #873C0A;
-
+    /* SHADOWS */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.12);
 }
 
 
-/* ==========================================
-   3. GLOBAL RESET
-   ========================================== */
+/* 3. GLOBAL RESET */
 
 * {
     margin: 0;
@@ -186,14 +139,18 @@ body {
     width: 100%;
     min-height: 100vh;
 
-    background: var(--bg-primary);
+    background-color: var(--bg-primary);
     color: var(--text-primary);
 
     font-family: var(--font-body);
 
     transition:
-        background var(--transition),
+        background-color var(--transition),
         color var(--transition);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
 }
 
 img {
@@ -203,12 +160,17 @@ img {
 
 a {
     color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
 }
 
 
-/* ==========================================
-   4. GLOBAL CONTAINER
-   ========================================== */
+/* 4. GLOBAL CONTAINER */
 
 .container {
     width: min(
@@ -220,9 +182,7 @@ a {
 }
 
 
-/* ==========================================
-   5. GLOBAL SECTION
-   ========================================== */
+/* 5. GLOBAL SECTION */
 
 .section {
     width: 100%;
@@ -230,36 +190,31 @@ a {
     padding-top: var(--section-padding-top);
     padding-bottom: var(--section-padding-bottom);
 
-    background: var(--bg-primary);
+    background-color: var(--bg-primary);
 }
 
 .section-alt {
-    background: var(--bg-secondary);
+    background-color: var(--bg-secondary);
 }
 
 
-/* ==========================================
-   6. GLOBAL RESPONSIVE DESIGN
-   ========================================== */
+/* 6. GLOBAL RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
 
     :root {
 
         /* CONTAINER */
-        --container-padding: var(--mobile-container-padding);
-
+        --container-padding: 20px;
 
         /* SECTION SPACING */
-        --section-padding-top: var(--mobile-section-padding);
-        --section-padding-bottom: var(--mobile-section-padding);
-
+        --section-padding-top: 60px;
+        --section-padding-bottom: 60px;
 
         /* GAPS */
-        --layout-gap: var(--mobile-layout-gap);
+        --layout-gap: 30px;
         --grid-gap: 24px;
         --flex-gap: 14px;
-
 
         /* HEADINGS */
         --heading-sm: 24px;
@@ -267,6 +222,8 @@ a {
         --heading-lg: 40px;
         --heading-xl: 44px;
 
+        /* NAVBAR */
+        --nav-gap: 16px;
     }
 
 }
