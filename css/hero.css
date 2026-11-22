@@ -33,16 +33,16 @@
     margin-inline: auto;
 
     display: flex;
-    flex-direction: column;
+    /* flex-direction: column; */
     justify-content: center;
     align-items: center;
     gap: var(--layout-gap);
 }
 /* HERO CONTENT */
 .hero-content{
-    flex: none;
+    flex: 1;
     width: 100%;
-    max-width: 700px;
+    max-width: 800px;
     text-align: center;
 }
 .hero-content .hero-status{
@@ -52,7 +52,7 @@
     font-weight: 500;
     color: var(--brand-primary);
 
-    line-height: 2;
+    line-height: 1;
     letter-spacing: 2px;
     font-style:italic;
 
@@ -212,9 +212,65 @@
     font-family: var(--font-code);
     font-size: var(--text-xs);
 }
+.hero-tech .html{
+    color: var(--brand-primary);
+    font-weight: 800;
+    line-height: 2;
+    font-style: italic;
+    font-size: 0.8rem;
+
+    /* background */
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    background: #0000009c;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    transition: all 0.3s ease;
+}
+.hero-tech .html:hover{
+    background: black;
+}
+.hero-tech .css{
+       color: rgb(0, 68, 255);
+    font-weight: 800;
+    line-height: 2;
+    font-style: italic;
+    font-size: 0.8rem;
+
+    /* background */
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    background: #0000009c;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    transition: all 0.3s ease;
+}
+.hero-tech .css:hover{
+    background: black;
+}
+
+.hero-tech .javascript{
+       color: rgb(255, 208, 0);
+    font-weight: 800;
+    line-height: 2;
+    font-style: italic;
+    font-size: 0.8rem;
+
+    /* background */
+    padding: 6px 10px;
+    border-radius: var(--radius-full);
+    background: #0000009c;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    transition: all 0.3s ease;
+}
+.hero-tech .javascript:hover{
+    background: black;
+}
+
 /* HERO IMAGE */
 .hero-image{
-    flex: none;
+    flex: 1;
     width: 100%;
     max-width: 500px;
 }
@@ -226,12 +282,13 @@
     border: 1px solid var(--border-color);
 }
 /* RESPONSIVE */
-@media (max-width: 768px) {
+@media (max-width: 800px) {
     .hero-section{
         min-height: auto;
     }
     .hero-container{
         min-height: auto;
+        flex-direction: column;
         gap: var(--layout-gap);
     }
     .hero-content{
@@ -239,5 +296,144 @@
     }
     .hero-image{
         width: 100%;
+    }
+}
+/* hero section animations */
+.delay-1{
+    animation-name:hero-01;
+    animation-delay: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 0.8s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-01{
+    from{
+        transform: translateY(60px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.delay-2{
+    animation-name:hero-02;
+    animation-delay: 1.2s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-02 {
+       from{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.delay-3{
+    animation-name:hero-03;
+    animation-delay: 1.4s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-03 {
+       from{
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.delay-4{
+    animation-name:hero-04;
+    animation-delay: 1.6s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-04 {
+       from{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.delay-5{
+    animation-name:hero-05;
+    animation-delay: 1.8s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-05 {
+       from{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.delay-6{
+    animation-name:hero-06;
+    animation-delay: 2s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+@keyframes hero-06 {
+       from{
+        transform: translateY(10px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.bounce-image{
+    animation: bouncing 10s ease 2s infinite alternate running forwards;
+    border-radius: var(--radius-lg);
+}
+@keyframes bouncing {
+    0%{
+        transform: translateY(0);
+        box-shadow: 0 10px 16px rgba(255, 158, 78, 0.822);
+    }
+    20%{
+        transform: translateY(20px);
+        box-shadow: 0 10px 20px rgba(255, 142, 49, 0.822);
+    }
+    40%{
+        transform: translateY(0);
+        box-shadow: 0 10px 16px rgba(255, 158, 78, 0.822);   
+    }
+    60%{
+        transform: translateY(20px);
+        box-shadow: 0 10px 20px rgba(255, 130, 27, 0.822);
+    }
+    80%{
+        transform: translateY(0);
+        box-shadow: 0 10px 16px rgba(255, 158, 78, 0.822);
+    }
+    100%{
+        transform: translateY(20px);
+        box-shadow: 0 10px 20px rgba(247, 120, 17, 0.822);
     }
 }
