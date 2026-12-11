@@ -8,32 +8,41 @@
   <link rel="stylesheet" href="/css/styles.css">
   <link rel="stylesheet" href="/css/navbar.css">
   <link rel="stylesheet" href="/css/hero.css">
+  <link rel="stylesheet" href="/css/about.css">
+  <!-- <link rel="stylesheet" href="/css/loading.css"> -->
 </head>
 
 <body>
   <!-- navigation bar  -->
-
-  <nav class="navbar">
-    <div class="logo">
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <a href="#home" class="logo" aria-label="Subhan Dev home">
       <svg viewBox="0 0 40 40" width="29" height="29" xmlns="http://www.w3.org/2000/svg">
         <path d="M20 3 L35 12 L35 28 L20 37 L5 28 L5 12 Z" stroke="#F28A35" stroke-width="2" fill="none" />
         <path d="M12 27 V13 L20 22 L28 13 V27" stroke="#F28A35" stroke-width="2" fill="none" />
       </svg>
       <span>SUBHAN<span class="orange">.DEV</span></span>
-    </div>
+    </a>
 
-    <ul class="nav-links">
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <ul class="nav-links" id="navLinks">
       <li class="nav-item"><a href="#home">Home</a></li>
       <li class="nav-item"><a href="#about">About</a></li>
       <li class="nav-item"><a href="#skills">Skills</a></li>
       <li class="nav-item"><a href="#projects">Projects</a></li>
       <li class="nav-item"><a href="#contact">Contact</a></li>
+      <li class="nav-item nav-cta-mobile"><a href="#contact" class="cta-button1">Lets Talk</a></li>
     </ul>
 
     <div class="nav-cta">
       <a href="#contact" class="cta-button1">Lets Talk</a>
     </div>
 
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
   </nav>
 
   <!-- closing navigation bar  -->
@@ -68,8 +77,8 @@
           <a href="#projects" class="primary-btn">
             Explore My Work ↗
           </a>
-          <a href="#demo" class="btn-secondary-glass">
-            <span>Watch demo</span>
+          <a href="#skills" class="btn-secondary-glass">
+            <span>My Skills</span>
             <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
               <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.6"
                 stroke-linecap="round" stroke-linejoin="round" />
@@ -93,6 +102,76 @@
     </div>
 
   </section>
+
+  <!-- About section -->
+
+  <section class="about-section section" id="about">
+
+    <div class="about-section-heading">
+      <span class="About-1">About Me</span>
+      <h2>Building digital products with purpose and <span>precision.</span></h2>
+      <p> I'm Subhan, a front-end developer focused on creating clean, fast and memorable web experiences.
+      </p>
+    </div>
+
+    <div class="about-container container">
+
+      <div class="about-left-side">
+        <h2>Who Am I?</h2>
+        <p>
+          I'm a front-end developer with a passion for creating clean, responsive websites. I enjoy turning creative
+          ideas into useful digital experiences. I have a strong foundation in HTML, CSS, and JavaScript, and I'm always
+          eager to learn new technologies and improve my skills.
+        </p>
+        <div class="about-cta">
+          <a href="#projects" class="about-primary">View Projects <span>↗</span></a>
+          <a href="#contact" class="about-secondary">Let's Work Together</a>
+        </div>
+        <hr class="line">
+        <div class="links-heading">
+          <h4>Social Media <span>Links</span></h4>
+        </div>
+        <div class="about-links">
+          <!-- youtube -->
+          <div class="youtube-icon icons">
+            <a href="https://www.youtube.com/@TheSubhanGPT" target="_blank">
+              <img src="/images/youtube.png" alt="this is a youtube image"> 
+            </a>
+          </div>
+          <!-- github -->
+            <div class="github-icon icons">
+            <a href="https://www.github.com/TheSubhanGPT" target="_blank">
+              <img src="/images/social.png" alt="this is a github image"> 
+            </a>
+          </div>
+          <!-- instagram -->
+          <div class="instagram-icon icons">
+            <a href="https://www.instagram.com/subhandev01/" target="_blank">
+              <img src="/images/instagram.png" alt="this is a instagram image">
+            </a>
+          </div>
+          <!-- linkedin -->
+          <div class="linkedin-icon icons">
+            <a href="https://www.linkedin.com/in/subhan-gpt/" target="_blank">
+              <img src="/images/linkedin.png" alt="this is a linkedin image">
+            </a>
+          </div>
+          <!-- threads -->
+          <div class="threads-icon icons">
+            <a href="https://www.threads.net/@subhandev01" target="_blank">
+              <img src="/images/thread-real.png" alt="this is a threads image">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right-side">
+        <div class="about-image">
+          <img src="/images/hero-section-image2.jpg" alt="Subhan working on a laptop">
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- Three.js -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
 
@@ -101,6 +180,7 @@
 
   <!-- Your JavaScript -->
   <script src="js/vanta.js"></script>
+  <script src="js/navbar.js"></script>
 </body>
 
 </html>
