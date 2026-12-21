@@ -1,0 +1,30 @@
+.skills-section{
+        padding-top: var(--section-padding-top);
+    padding-bottom: var(--section-padding-bottom);
+    width: 100%;
+    min-height: 100dvh;
+    margin: 0;
+}
+.section-heading{
+    /* max-width: 700px; */
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.cards{
+    flex: 1 1 250px;
+    /* max-width: 280px; */
+    width: 300p;
+    height: auto;
+    background-color: black;
+    padding: 10px;
+}
