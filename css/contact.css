@@ -1,0 +1,319 @@
+/* ============================================
+   CONTACT SECTION
+   ============================================ */
+
+.contact-header {
+    max-width: var(--content-max-width);
+    margin-bottom: var(--layout-gap);
+}
+
+.contact-eyebrow {
+    display: inline-block;
+    font-family: var(--font-code);
+    font-size: var(--text-sm);
+    color: var(--brand-primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.contact-title {
+    font-size: var(--heading-lg);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.contact-title span {
+    color: var(--brand-primary);
+}
+
+.contact-subtitle {
+    font-size: var(--text-lg);
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 560px;
+}
+
+/* ---------- Grid Layout ---------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: var(--grid-gap);
+    align-items: start;
+}
+
+/* ---------- Left Info Cards ---------- */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flex-gap);
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: var(--card-padding);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+a.contact-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--brand-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-card-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: rgba(236, 94, 39, 0.12);
+    color: var(--brand-primary);
+    border-radius: var(--radius-sm);
+    transition: background-color var(--transition);
+}
+
+a.contact-card:hover .contact-card-icon {
+    background-color: var(--brand-primary);
+    color: var(--button-text);
+}
+
+.contact-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.contact-card-label {
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.contact-card-value {
+    font-size: var(--text-base);
+    font-weight: 600;
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+/* ---------- Socials ---------- */
+.contact-socials {
+    margin-top: 8px;
+}
+
+.contact-socials-label {
+    display: block;
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 12px;
+}
+
+.contact-socials-row {
+    display: flex;
+    gap: 10px;
+}
+
+.social-btn {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    transition:
+        background-color var(--transition),
+        color var(--transition),
+        border-color var(--transition),
+        transform var(--transition);
+}
+
+.social-btn:hover {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: var(--button-text);
+    transform: translateY(-2px);
+}
+
+/* ---------- Form ---------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flex-gap);
+    padding: var(--card-padding);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--flex-gap);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    font-size: var(--text-base);
+    outline: none;
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background-color var(--transition);
+}
+
+.form-input::placeholder {
+    color: var(--text-muted);
+}
+
+.form-input:focus {
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(236, 94, 39, 0.15);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 140px;
+    line-height: 1.5;
+}
+
+/* Invalid state (JS adds .invalid class) */
+.form-input.invalid {
+    border-color: #e5484d;
+    box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.12);
+}
+
+/* ---------- Submit Button ---------- */
+.contact-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: var(--button-padding);
+    background-color: var(--brand-primary);
+    color: var(--button-text);
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: var(--text-base);
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background-color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.contact-submit:hover {
+    background-color: var(--brand-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-submit:active {
+    background-color: var(--brand-pressed);
+    transform: translateY(0);
+}
+
+.contact-submit svg {
+    transition: transform var(--transition);
+}
+
+.contact-submit:hover svg {
+    transform: translateX(4px);
+}
+
+/* ---------- Form Status ---------- */
+.form-status {
+    font-size: var(--text-sm);
+    min-height: 20px;
+    color: var(--text-secondary);
+}
+
+.form-status.success {
+    color: #46a758;
+}
+
+.form-status.error {
+    color: #e5484d;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-title {
+        font-size: var(--heading-md);
+    }
+
+    .contact-subtitle {
+        font-size: var(--text-base);
+    }
+
+    .contact-header {
+        margin-bottom: var(--layout-gap);
+    }
+
+    .contact-card {
+        padding: 18px;
+    }
+
+    .contact-card-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .contact-form {
+        padding: 20px;
+        border-radius: var(--radius-md);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-submit {
+        width: 100%;
+    }
+}
